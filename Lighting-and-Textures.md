@@ -37,19 +37,19 @@ Some areas were difficult because the map is meant to feel dark and dangerous, b
 
 ## Example 1: Lava room lighting and hazard readability
 
-![Lava room lighting example](PASTE_IMAGE_LINK_HERE)
+![Lava room lighting example](lighting1.png)
 
 This screenshot shows the lava room after adding lighting and texture work. The goal was to make the lava feel dangerous and visually dominant while still keeping the path readable. The lighting helps separate the playable route from the hazard and supports the tension of moving through the room.
 
 ## Example 2: Bunker texture and lighting theme
 
-![Bunker texture and lighting example](PASTE_IMAGE_LINK_HERE)
+![Bunker texture and lighting example](lighting2.png)
 
 This screenshot shows how I used darker bunker-like textures with stronger lighting contrast. I wanted the space to feel enclosed and dangerous, but not so dark that the player would be confused. The textures help establish the constructed bunker theme, while the lighting helps define the path and important areas.
 
 ## Example 3: Final encounter / portal lighting
 
-![Final encounter or portal lighting example](PASTE_IMAGE_LINK_HERE)
+![Final encounter or portal lighting example](lighting3.png)
 
 This area shows how the lighting and textures support the end of the level. I wanted the final section to feel more dramatic than the earlier rooms, so I used lighting and environmental contrast to make the ending feel more intentional and complete.
 
@@ -65,4 +65,4 @@ With more time, I would continue polishing the lighting so that each area has a 
 
 More information about gameplay changes and iteration can be found here:
 
-[Gameplay and Iteration](PASTE_GAMEPLAY_AND_ITERATION_PAGE_LINK_HERE)
+[Gameplay and Iteration](https://github.com/Lemonrindstone/Quake-map-Single-Player-Lava/wiki/Gameplay-and-Iteration)
