@@ -6,8 +6,6 @@ This page documents the gameplay and iteration process for my single-player Quak
 
 The gameplay and iteration walkthrough video can be viewed here:
 
-[![Gameplay and Iteration walkthrough video](https://github.com/Lemonrindstone/Quake-map-Single-Player-Lava/blob/main/thumbnail1.png?raw=true)](https://www.youtube.com/watch?v=pT3JZCya0NE)
-
 Direct video link: [Click here to watch the gameplay and iteration walkthrough](https://www.youtube.com/watch?v=pT3JZCya0NE)
 
 ## Process overview
