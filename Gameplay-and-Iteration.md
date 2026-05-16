@@ -85,13 +85,13 @@ I added a mini-boss room, a boss room, and an end portal to make the map feel mo
 
 ### Screenshot 1: Gameplay progression
 
-![Gameplay progression screenshot](https://github.com/Lemonrindstone/Quake-map-Single-Player-Lava/blob/main/PASTE_IMAGE_FILENAME_HERE.png?raw=true)
+![Gameplay progression screenshot](https://github.com/Lemonrindstone/Quake-map-Single-Player-Lava/blob/main/iteration6.png?raw=true)
 
 This screenshot shows one of the areas where I developed the level’s progression. The player moves through the bunker while dealing with hazards, combat, and locked progression. This helped the map feel more like a complete single-player level instead of a simple test space.
 
 ### Screenshot 2: Encounter or hazard area
 
-![Encounter or hazard screenshot](https://github.com/Lemonrindstone/Quake-map-Single-Player-Lava/blob/main/PASTE_IMAGE_FILENAME_HERE.png?raw=true)
+![Encounter or hazard screenshot](https://github.com/Lemonrindstone/Quake-map-Single-Player-Lava/blob/main/iteration5.png?raw=true)
 
 This screenshot shows one of the gameplay spaces where I worked on combat, movement, or hazard timing. The goal was to create an area that asks the player to think about positioning and movement instead of just walking straight through the level.
 
