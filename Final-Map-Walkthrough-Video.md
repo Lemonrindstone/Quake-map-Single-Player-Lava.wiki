@@ -1,24 +1,22 @@
 # Final map walkthrough video
 
-This page documents the final release and walkthrough video for my single-player Quake map, **[Map Title]**.
+This page documents the final release and walkthrough video for my single-player Quake map, Volcano Bunker.
 
 ## Final Map Release
 
 The finished `.bsp` file is available in the Releases section of this repository:
 
-[Download the final map release](PASTE_RELEASE_URL_HERE)
+[Download the final release](https://github.com/Lemonrindstone/Quake-map-Single-Player-Lava/releases/tag/v1.0.0)
 
 ## Walkthrough Video
 
 The final walkthrough video can be viewed here:
-
-[![Final map walkthrough video](PASTE_THUMBNAIL_IMAGE_URL_HERE)](PASTE_VIDEO_URL_HERE)
-
-Direct video link: [Final map walkthrough video](PASTE_VIDEO_URL_HERE)
+[![Final map walkthrough video](https://github.com/Lemonrindstone/Quake-map-Single-Player-Lava/blob/main/thumbnail2.png?raw=true)](https://www.youtube.com/watch?v=pT3JZCya0NE)
+[Click here to watch the final map walkthrough video](https://www.youtube.com/watch?v=pT3JZCya0NE)
 
 ## Map Description
 
-**[Map Title]** is a single-player Quake map focused on [briefly describe the main idea: combat pacing, exploration, verticality, dungeon progression, horror atmosphere, etc.].
+Volcano Bunker is a single-player Quake level focused on a fun little puzzle with lava hiding a path, and combat in rooms with lava along the walls. 
 
 The goal of the level was to create a playable single-player experience that shows my ability to build readable spaces, structure encounters, guide the player through the environment, and iterate on the map based on testing.
 
@@ -53,6 +51,6 @@ These changes were made to improve readability, pacing, combat flow, and the ove
 - You can run out of ammo if you aren't careful. I think it add to the challenge a bit though, so I didn't change it. 
 - The lava timing is tight, and you can get stuck taking a bunch of damage if you mess it up, but I think that's fair.
 
-## Walkthrough Video
 
-[Click here to watch the final map walkthrough video](https://www.youtube.com/watch?v=pT3JZCya0NE)
+
+
