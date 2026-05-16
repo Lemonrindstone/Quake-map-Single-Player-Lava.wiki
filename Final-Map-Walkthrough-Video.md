@@ -10,9 +10,10 @@ The finished `.bsp` file is available in the Releases section of this repository
 
 ## Walkthrough Video
 
-The final walkthrough video can be viewed here:
+The final walkthrough video can be viewed by clicking on this thumbnail:
 [![Final map walkthrough video](https://github.com/Lemonrindstone/Quake-map-Single-Player-Lava/blob/main/thumbnail2.png?raw=true)](https://www.youtube.com/watch?v=pT3JZCya0NE)
-[Click here to watch the final map walkthrough video](https://www.youtube.com/watch?v=pT3JZCya0NE)
+
+[Or you can click here to watch the final map walkthrough video](https://www.youtube.com/watch?v=pT3JZCya0NE)
 
 ## Map Description
 
